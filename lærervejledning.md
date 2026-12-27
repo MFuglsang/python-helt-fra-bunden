@@ -25,7 +25,7 @@
 - **Egen eksperimenteren (10 min)**: Eleverne ændrer koden og ser hvad der sker
 - **Afslutning (5 min)**: Recap og forberedelse til næste modul
 
-**Total**: ~40 minutter
+**Total**: ~40 minutter plus ca. 10 minutter til de nye små øvelser. Del eventuelt modulet over to gange.
 
 ### Undervisningsstrategi
 
@@ -57,6 +57,26 @@
 ### Forberedelse til næste modul
 - "Næste gang lærer vi om variabler - det er som biler hvor vi gemmer information"
 
+### Løsninger til små øvelser 1A–1B
+
+Lad eleven køre hver celle og forklare resultatet, før I går videre. Andre tekster er også rigtige.
+
+```python
+# 1: En mulig ændring
+print('Goddag!')
+
+# 2: To linjer
+print('kat')
+print('blå')
+
+# 3: Først 4, så 7, til sidst 10
+print(7 + 3)
+
+# 4: Tekst og regnestykke på hver sin linje
+print('Mit regnestykke')
+print(6 + 2)
+```
+
 ---
 
 ## Modul 02: Variabler
@@ -75,7 +95,7 @@
 - **Elevøvelser (15 min)**: Eleverne løser opgaver
 - **Fælles gennemgang (5 min)**: Hvad lærte vi?
 
-**Total**: ~50 minutter
+**Total**: ~50 minutter plus ca. 20 minutter til de nye små øvelser. Del eventuelt modulet over flere gange.
 
 ### Undervisningsstrategi
 
@@ -148,6 +168,43 @@ sum_tal = tal1 + tal2
 print(sum_tal)  # Output: 30
 ```
 
+### Løsninger til små øvelser 2A–2E
+
+Øvelse 1–4 bygger fra at gemme og vise til at regne med en variabel. I øvelse 5–7 kommer input og omdannelse til tal ovenpå. Andre værdier og spørgsmål er også rigtige.
+
+```python
+# 1: En mulig ændring
+dyr = 'hund'
+print(dyr)
+
+# 2
+farve = 'blå'
+print(farve)
+
+# 3: 3 + 2 giver 5; 4 + 2 giver 6
+antal = 4
+print(antal + 2)
+
+# 4
+point = 5
+nye_point = point + 2
+print(nye_point)
+
+# 5
+dyr = input('Hvilket dyr kan du lide? ')
+print(dyr)
+
+# 6: Med 4 giver den guidede celle først 6 og derefter 9
+svar = input('Skriv et helt tal: ')
+tal = int(svar)
+print(tal * 2)
+
+# 7
+svar = input('Skriv en pris: ')
+pris = float(svar)
+print(pris / 2)
+```
+
 ### Forberedelse til næste modul
 - "Næste modul handler om betingelser - det er når vi lader computeren tage beslutninger!"
 
@@ -169,7 +226,7 @@ print(sum_tal)  # Output: 30
 - **Elevøvelser (15 min)**: Eleverne løser opgaver
 - **Samlet demo (5 min)**: Eleverne kombinerer hvad de har lært
 
-**Total**: ~55 minutter
+**Total**: ~55 minutter plus ca. 20 minutter til de nye små øvelser. Del eventuelt modulet over flere gange.
 
 ### Undervisningsstrategi
 
@@ -265,6 +322,53 @@ if point >= 80:
     print(navn + ', du har fået 10-taller!')
 else:
     print(navn + ', træn mere næste gang')
+```
+
+### Løsninger til små øvelser 3A–3D
+
+Lad eleverne afprøve værdierne på begge sider af grænsen og på selve grænsen. I øvelse 6 genbruges input og `int()` fra modul 2; i øvelse 7 øves de tre valg før opgaven med input.
+
+```python
+# 1: Viser først 5 og derefter 8
+point = 8
+print(point)
+
+# 2: 5 giver False; 8 og 10 giver True
+point = 8
+print(point >= 8)
+
+# 3: 8 giver True; 7 giver False
+point = 8
+print(point == 8)
+
+# 4: Ingen besked ved 5; besked ved 8 og 10
+point = 8
+if point >= 8:
+    print('Du har mindst 8 point')
+
+# 5
+point = 5
+if point >= 8:
+    print('Du har mindst 8 point')
+else:
+    print('Du har færre end 8 point')
+
+# 6
+svar = input('Hvor mange point har du? ')
+point = int(svar)
+if point >= 8:
+    print('Du har mindst 8 point')
+else:
+    print('Du har færre end 8 point')
+
+# 7
+tal = 0
+if tal > 0:
+    print('Positivt')
+elif tal < 0:
+    print('Negativt')
+else:
+    print('Nul')
 ```
 
 ### Forberedelse til næste modul
