@@ -918,6 +918,63 @@ Du som lærer skal give hints, ikke løsningen!
 
 ---
 
+## Små øvelser i modul 04–10
+
+Brug de nye mellemtrin undervejs, før eleverne går videre til de større opgaver. Afsæt cirka 10–15 ekstra minutter pr. modul 04–09, eller fordel indholdet over flere gange. Lad eleverne gætte resultatet, køre cellen og forklare forskellen. Andre navne og værdier er også rigtige.
+
+### Modul 04: Løkker
+
+- **4A:** `range(3)` giver tre hilsner. Med `range(5)` og `print(tal)` vises 0, 1, 2, 3, 4.
+- **4B:** `3 * tal` giver 3, 6, 9. Slutværdien 4 er ikke med i `range(1, 4)`.
+- **4C:** Først vises 3, 4, 5; med `tal > 3` vises 4, 5. Vis de to niveauer af indrykning.
+
+### Modul 05: Funktioner
+
+- **5A:** To kald til `hils()` giver to hilsner.
+- **5B:** `hils('Ali')` og `hils('Anna')` giver hver sin hilsen.
+- **5C:** Med `dobbelt(5)` vises 10 og 11. `return` giver resultatet tilbage; `print` viser det.
+
+### Modul 06: Lister
+
+- **6A:** For eksempel `dyr = ['kat', 'hund']` efterfulgt af `print(dyr)`.
+- **6B:** `dyr[1]` giver `hund`, og `dyr[2]` giver `fugl`. Indeks starter ved 0.
+- **6C:** For eksempel `frugter.append('appelsin')` før løkken giver fire linjer.
+
+### Modul 07: Ordbøger
+
+- **7A:** `navn` har værdien `Miso`. Et ekstra par kan være `'farve': 'sort'`.
+- **7B:** `print(priser['pære'])` giver 3. Tilføj med `priser['banan'] = 2`, og vis med `print(priser['banan'])`.
+- **7C:** Søgning efter `pære` med `.get()` giver 3; en manglende nøgle giver den valgte besked.
+
+### Modul 08: Tekstbehandling
+
+- **8A:** `.lower()` giver `hej`, mens den oprindelige tekst stadig er `Hej`.
+- **8B:** Listen har tre ord. `print(ord[0])` viser første ord.
+- **8C:** `hund` og `Kat` giver `False`. For eksempel giver `print('kat' in tekst.lower())` `True`, også hvis teksten indeholder `Kat`.
+
+### Modul 09: Projekt
+
+I den første celle giver `blå` beskeden `Rigtigt!`, mens et andet svar giver den anden besked. Den anden celle giver 1 point med `blå` og 0 med `grøn`. En mulig udvidelse med to spørgsmål:
+
+```python
+point = 0
+svar = input('Hvilken farve har himlen på en klar dag? ')
+if svar.lower() == 'blå':
+    point = point + 1
+svar = input('Hvilket dyr siger mjav? ')
+if svar.lower() == 'kat':
+    point = point + 1
+print('Point:', point)
+```
+
+Test med to rigtige, ét rigtigt og ingen rigtige svar. Quizzen er et mellemtrin; mind eleverne om kravet om mindst tre koncepter i det færdige projekt.
+
+### Modul 10: Ekstra øvelser
+
+Øvelserne er valgfrie og kan bruges efter de relevante moduler. Hjælp eleverne med at dele en opgave op, køre efter hvert trin og først derefter åbne løsningsforslaget.
+
+---
+
 ## Tips til Undervisning Generelt
 
 ### Before Session
